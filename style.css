@@ -1,0 +1,153 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    line-height: 1.5%;
+}
+
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header h2{
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+header nav ul{
+    list-style:none ;
+    display: flex;
+    gap: 20px;
+}
+
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+
+main > section:first-of-type {
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+main > section:first-of-type img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 40px;
+    border-radius: 20%;
+}
+
+main > :first-of-type p{
+    background-color: white;
+    padding: 8px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    transform: rotate(-5deg);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1,);
+}
+main > section:first-of-type h1{
+    font-size: 2rem;
+    text-align: center;
+    max-width: 600px; 
+    margin: 10px 25px;
+    line-height: 1.3;
+}
+
+main > section:first-of-type button{
+    background: color #000;;
+    color: white;
+    border:none;
+    padding: 12px 28px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 15px;
+    border-radius: 50px;
+}
+
+main > section:first-of-type nav{
+    background-color: white;
+    padding: 12px 24px;
+    border-radius: 50px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1,);    
+}
+
+main > section:first-of-type nav ul{
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+main > section:first-of-type nav a {
+    color: black;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction:column;
+    align-items:center;
+    gap: 20px;
+}
+
+
+
+main > section:last-of-type {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 8px 20px;
+}
+
+img {
+    border-radius: 30%;
+    max-width: 100%;
+    height: auto;
+}
+
+p{
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+footer{
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid #eee;
+}
+
+footer nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer nav a{
+    color:#000;
+    text-decoration:none;
+}
